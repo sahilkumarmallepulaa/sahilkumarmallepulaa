@@ -28,3 +28,4 @@ Java Full Stack Developer with around 2 years of experience building backend ser
 ### 🤝 Connect With Me
 
 - [LinkedIn](https://linkedin.com/in/sahil-kumar-mallepula)
+- sahilkumarmallepula@gmail.com

@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Sahil Kumar 👋
 
-<!--
-**sahilkumarmallepulaa/sahilkumarmallepulaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Full Stack Developer | Spring Boot | Microservices | React
 
-Here are some ideas to get you started:
+Java Full Stack Developer with around 2 years of experience building backend services and full-stack applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+
+- **Languages:** Java, SQL, JavaScript
+- **Backend:** Spring Boot, Spring Security, REST APIs, Microservices
+- **Frontend:** React.js, HTML, CSS
+- **Database:** MySQL, PostgreSQL, MongoDB
+- **Tools:** Git, GitHub, Maven, Docker
+
+### 🚀 Featured Projects
+
+**1. AI-Powered Smart Hospital Management System**
+- Java 21, Spring Boot, MySQL, React
+- Healthcare management application with automated testing.
+
+**2. GrandStay – Hotel Booking Management System**
+- Java 21, Spring Boot Microservices, Spring Cloud, MySQL, React
+- Hotel booking application with service discovery and JWT authentication.
+
+### 📜 Certifications
+- Microsoft Azure Fundamentals (AZ-900)
+
+### 🤝 Connect With Me
+
+- [LinkedIn](https://linkedin.com/in/sahil-kumar-mallepula)

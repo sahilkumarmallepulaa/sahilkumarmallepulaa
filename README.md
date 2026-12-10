@@ -1,4 +1,4 @@
-# Hi, I'm Sahil Kumar 👋
+# Hi, I'm Sahil Kumar 
 
 ### Java Full Stack Developer | Spring Boot | Microservices | React
 
